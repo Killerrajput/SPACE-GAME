@@ -1,0 +1,8 @@
+{
+  "music_volume": 0.9466666666666667,
+  "controls": {
+    "left": "K_LEFT",
+    "right": "K_RIGHT",
+    "fire": "K_SPACE"
+  }
+}
